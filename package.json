@@ -1,0 +1,24 @@
+{
+  "name": "ex_m15_api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ashfarell/Ex_M15_API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ashfarell/Ex_M15_API/issues"
+  },
+  "homepage": "https://github.com/Ashfarell/Ex_M15_API#readme",
+  "dependencies": {
+    "cypress": "^13.6.0"
+  }
+}
